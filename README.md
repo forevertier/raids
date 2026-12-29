@@ -1,10 +1,10 @@
 # Chuletas de raid / Raid cheat sheets
 
-World of Warcraft: Forever · https://forevertier.github.io/raids/
+World of Warcraft: Forever · https://wowf.es/raids/
 
-- [The Barrow Deeps](https://forevertier.github.io/raids/barrow/) (10): 9 jefes / bosses · [PDF](https://forevertier.github.io/raids/barrow/barrow.pdf)
-- [Hyjal Summit](https://forevertier.github.io/raids/hyjal/) (20): 13 jefes / bosses · [PDF](https://forevertier.github.io/raids/hyjal/hyjal.pdf)
-- [Onyxia's Lair](https://forevertier.github.io/raids/onyxia/) (40): Onyxia · [PDF](https://forevertier.github.io/raids/onyxia/onyxia.pdf)
+- [The Barrow Deeps](https://wowf.es/raids/barrow/) (10): 9 jefes / bosses · [PDF](https://wowf.es/raids/barrow/barrow.pdf)
+- [Hyjal Summit](https://wowf.es/raids/hyjal/) (20): 13 jefes / bosses · [PDF](https://wowf.es/raids/hyjal/hyjal.pdf)
+- [Onyxia's Lair](https://wowf.es/raids/onyxia/) (40): Onyxia · [PDF](https://wowf.es/raids/onyxia/onyxia.pdf)
 
 Qué hace cada jefe, dónde ponerse y qué llevar, en español e inglés. Los tiempos son aproximados; las fuentes, con su fecha, están en cada chuleta.
 What each boss does, where to stand and what to bring, in Spanish and English. Times are approximate; sources, with dates, are in each cheat sheet.
